@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="160" height="50" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Book Stack Group -->
+    <g transform="translate(10, 5)">
+        <!-- Bottom Book -->
+        <path d="M5 30h30c1.1 0 2 0.9 2 2v3c0 1.1-0.9 2-2 2H5c-1.1 0-2-0.9-2-2v-3c0-1.1 0.9-2 2-2z" fill="#3498db"/>
+        <!-- Middle Book -->
+        <path d="M3 23h34c1.1 0 2 0.9 2 2v3c0 1.1-0.9 2-2 2H3c-1.1 0-2-0.9-2-2v-3c0-1.1 0.9-2 2-2z" fill="#2980b9"/>
+        <!-- Top Book -->
+        <path d="M7 16h28c1.1 0 2 0.9 2 2v3c0 1.1-0.9 2-2 2H7c-1.1 0-2-0.9-2-2v-3c0-1.1 0.9-2 2-2z" fill="#1abc9c"/>
+        <!-- Open Book -->
+        <path d="M10 8c0 0 5-3 15-3s15 3 15 3v6c0 0-5-3-15-3S10 14 10 14V8z" fill="#ecf0f1"/>
+        <path d="M25 5c10 0 15 3 15 3s-5-6-15-6S10 5 10 5s5-3 15-3z" fill="#bdc3c7"/>
+    </g>
+    <!-- Text -->
+    <g transform="translate(50, 30)">
+        <text font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#2c3e50">
+            <tspan x="0" y="0">E-Book</tspan>
+        </text>
+    </g>
+    <g transform="translate(50, 45)">
+        <text font-family="Arial, sans-serif" font-size="16" fill="#7f8c8d">
+            <tspan x="0" y="0">Library</tspan>
+        </text>
+    </g>
+</svg>

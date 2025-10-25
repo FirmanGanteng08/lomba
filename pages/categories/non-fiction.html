@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Fiction Books - E-Book Library</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/categories.css">
+    <link rel="stylesheet" href="../../css/category-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf_viewer.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../../images/logo.svg" alt="E-Book Library Logo">
+        </div>
+        <div class="nav-links">
+            <a href="../../index.html">Home</a>
+            <a href="../categories.html" class="active">Categories</a>
+            <a href="../about.html">About</a>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search in Non-Fiction...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+    </nav>
+
+    <header class="category-header non-fiction-header">
+        <div class="category-header-content" data-aos="fade-up">
+            <div class="category-icon">
+                <i class="fas fa-book-open"></i>
+            </div>
+            <h1>Non-Fiction Books</h1>
+            <p>Explore real stories, insights, and knowledge that inspire and educate</p>
+            <div class="category-stats">
+                <div class="stat">
+                    <span class="stat-number">1,800+</span>
+                    <span class="stat-label">Books</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">120+</span>
+                    <span class="stat-label">Authors</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">8+</span>
+                    <span class="stat-label">Sub-Categories</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="category-detail-container">
+        <aside class="subcategory-sidebar" data-aos="fade-right">
+            <h3>Non-Fiction Sub-Categories</h3>
+            <ul class="subcategory-list">
+                <li class="active" data-subcategory="all">All Non-Fiction</li>
+                <li data-subcategory="motivational">Motivational</li>
+                <li data-subcategory="biography">Biography</li>
+                <li data-subcategory="education">Education</li>
+                <li data-subcategory="selfhelp">Self-Help</li>
+                <li data-subcategory="science">Science</li>
+                <li data-subcategory="history">History</li>
+                <li data-subcategory="philosophy">Philosophy</li>
+                <li data-subcategory="psychology">Psychology</li>
+            </ul>
+
+            <div class="filter-section">
+                <h3>Filter By</h3>
+                <div class="filter-group">
+                    <h4>Rating</h4>
+                    <div class="rating-filter">
+                        <input type="checkbox" id="rating5" value="5">
+                        <label for="rating5">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </label>
+                    </div>
+                    <div class="rating-filter">
+                        <input type="checkbox" id="rating4" value="4">
+                        <label for="rating4">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Language</h4>
+                    <div class="checkbox-filter">
+                        <input type="checkbox" id="english" checked>
+                        <label for="english">English</label>
+                    </div>
+                    <div class="checkbox-filter">
+                        <input type="checkbox" id="indonesia">
+                        <label for="indonesia">Indonesia</label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Publication Year</h4>
+                    <div class="checkbox-filter">
+                        <input type="checkbox" id="2020-2025">
+                        <label for="2020-2025">2020-2025</label>
+                    </div>
+                    <div class="checkbox-filter">
+                        <input type="checkbox" id="2015-2019">
+                        <label for="2015-2019">2015-2019</label>
+                    </div>
+                    <div class="checkbox-filter">
+                        <input type="checkbox" id="before-2015">
+                        <label for="before-2015">Before 2015</label>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <section class="books-content">
+            <div class="books-header">
+                <div class="books-count" data-aos="fade-right">
+                    <span id="bookCount">0</span> Books Found
+                </div>
+                <div class="sort-filter" data-aos="fade-left">
+                    <select id="sortBooks">
+                        <option value="popular">Most Popular</option>
+                        <option value="newest">Newest First</option>
+                        <option value="rating">Highest Rated</option>
+                        <option value="title">Title A-Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="featured-subcategory" data-aos="fade-up">
+                <h2>Popular in Non-Fiction</h2>
+                <div class="featured-books-slider" id="featuredBooks">
+                    <!-- Featured books will be loaded here -->
+                </div>
+            </div>
+
+            <div class="books-grid" id="booksGrid">
+                <!-- Books will be loaded here -->
+            </div>
+
+            <div class="pagination" id="pagination">
+                <!-- Pagination will be added here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- PDF Reader Modal -->
+    <div id="pdfModal" class="modal pdf-modal">
+        <button class="close-modal" title="Close"><i class="fas fa-times"></i></button>
+        <div class="modal-content pdf-modal-content">
+            <div class="pdf-header">
+                <h2 id="pdfTitle">Book Title</h2>
+                <div class="pdf-controls">
+                    <button id="previousPage" title="Previous Page"><i class="fas fa-chevron-left"></i></button>
+                    <span id="pageInfo">Page <span id="pageNum">1</span> of <span id="pageCount">1</span></span>
+                    <button id="nextPage" title="Next Page"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div id="pdfViewer" class="pdf-viewer">
+                <div class="pdf-loading">
+                    <div class="spinner"></div>
+                    <p>Loading PDF...</p>
+                </div>
+                <canvas id="pdfCanvas"></canvas>
+            </div>
+            <div class="pdf-toolbar">
+                <button id="zoomOut" title="Zoom Out"><i class="fas fa-search-minus"></i><span>Zoom Out</span></button>
+                <button id="zoomIn" title="Zoom In"><i class="fas fa-search-plus"></i><span>Zoom In</span></button>
+                <div class="separator"></div>
+                <button id="fitWidth" title="Fit to Width"><i class="fas fa-arrows-alt-h"></i><span>Fit Width</span></button>
+                <button id="fitPage" title="Fit to Page"><i class="fas fa-compress-arrows-alt"></i><span>Fit Page</span></button>
+                <div class="separator"></div>
+                <a id="downloadPdf" class="download-btn" download title="Download PDF"><i class="fas fa-download"></i><span>Download</span></a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About E-Book Library</h3>
+                <p>Your premier destination for digital reading, offering a vast collection of e-books across multiple genres.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="fiction.html">Fiction</a></li>
+                    <li><a href="non-fiction.html" class="active">Non-Fiction</a></li>
+                    <li><a href="science.html">Science</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../featured.html">Featured Books</a></li>
+                    <li><a href="../about.html">About Us</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 E-Book Library. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script>
+    <script src="../../js/category-nonfiction.js"></script>
+</body>
+</html>

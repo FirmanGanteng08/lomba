@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - E-Book Library</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/categories.css">
+    <link rel="stylesheet" href="../css/modal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../images/logo.svg" alt="E-Book Library Logo">
+        </div>
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="categories.html" class="active">Categories</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <main class="categories-page">
+        <h1>Book Categories</h1>
+        <div class="category-grid">
+            <a href="categories/fiction.html" class="category-card">
+                <i class="fas fa-book"></i>
+                <h3>Fiction</h3>
+                <p>Explore amazing stories and adventures</p>
+                <div class="category-hover">
+                    <span>Browse Fiction Books</span>
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+            <a href="categories/non-fiction.html" class="category-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Non-Fiction</h3>
+                <p>Learn from real-world experiences</p>
+                <div class="category-hover">
+                    <span>Browse Non-Fiction Books</span>
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+        </div>
+
+        <div id="categoryBooks" class="category-books">
+            <!-- Books will be loaded here via JavaScript -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About E-Book Library</h3>
+                <p>Your premier destination for digital reading, offering a vast collection of e-books across multiple genres.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="pages/categories.html">Categories</a></li>
+                    <li><a href="pages/featured.html">Featured Books</a></li>
+                    <li><a href="pages/about.html">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-envelope"></i> support@ebooklibrary.com</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Library Street, Book City</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 E-Book Library. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script>
+    <script src="../js/categories.js"></script>
+</body>
+</html>

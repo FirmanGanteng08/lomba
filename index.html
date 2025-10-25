@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Book Library - Your Digital Reading Haven</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.svg" alt="E-Book Library Logo">
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="pages/categories.html">Categories</a>
+            <a href="pages/about.html">About</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <h1>Explore a World of Knowledge</h1>
+            <p>Your gateway to unlimited digital reading experiences</p>
+            <div class="hero-buttons">
+                <a href="pages/categories.html" class="cta-button primary">Browse Library</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">10,000+</span>
+                    <span class="stat-label">Books</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Categories</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1M+</span>
+                    <span class="stat-label">Readers</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="highlights">
+        <div class="highlight-content" data-aos="fade-right">
+            <h2>This Week's Highlights</h2>
+            <div class="highlight-grid">
+                <div class="highlight-item">
+                    <div class="highlight-image">
+                        <img src="images/fiction/historical/laut-bercerita.png" alt="Featured Book 1">
+                        <div class="highlight-overlay">
+                            <span class="highlight-tag">New Release</span>
+                        </div>
+                    </div>
+                    <h3>Laut Bercerita</h3>
+                    <p>by Leila S. Chudori</p>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-image">
+                        <img src="images/fiction/fantasy/seporsi-mie-ayam-sebelum-mati.png" alt="Featured Book 2">
+                        <div class="highlight-overlay">
+                            <span class="highlight-tag">Bestseller</span>
+                        </div>
+                    </div>
+                    <h3>Seporsi Mie Ayam Sebelum Mati</h3>
+                    <p>by Brian Khrisna</p>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-image">
+                        <img src="images/non-fiction/self-help/atomic-habits.png" alt="Featured Book 3">
+                        <div class="highlight-overlay">
+                            <span class="highlight-tag">Editor's Choice</span>
+                        </div>
+                    </div>
+                    <h3>Atomic Habits</h3>
+                    <p>by James Clear</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories-preview">
+        <h2 data-aos="fade-up">Popular Categories</h2>
+        <div class="categories-grid">
+            <a href="pages/categories.html#fiction" class="category-preview-card" data-aos="zoom-in">
+                <i class="fas fa-book"></i>
+                <h3>Fiction</h3>
+                <span class="book-count">2.5k+ Books</span>
+            </a>
+            <a href="pages/categories.html#business" class="category-preview-card" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fas fa-chart-line"></i>
+                <h3>Business</h3>
+                <span class="book-count">1.8k+ Books</span>
+            </a>
+            <a href="pages/categories.html#science" class="category-preview-card" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fas fa-atom"></i>
+                <h3>Science</h3>
+                <span class="book-count">1.2k+ Books</span>
+            </a>
+            <a href="pages/categories.html#technology" class="category-preview-card" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Technology</h3>
+                <span class="book-count">1.5k+ Books</span>
+            </a>
+        </div>
+        <div class="categories-cta" data-aos="fade-up">
+            <a href="pages/categories.html" class="view-all-button">Explore All Categories</a>
+        </div>
+    </section>
+
+    <section class="join-community" data-aos="fade-up">
+        <div class="join-content">
+            <div class="join-text">
+                <h2>Join Our Reading Community</h2>
+                <p>Get exclusive access to new releases, reading recommendations, and special offers.</p>
+                <ul class="benefits-list">
+                    <li><i class="fas fa-check"></i> Early access to new releases</li>
+                    <li><i class="fas fa-check"></i> Personalized book recommendations</li>
+                    <li><i class="fas fa-check"></i> Exclusive member discounts</li>
+                    <li><i class="fas fa-check"></i> Monthly newsletter</li>
+                </ul>
+            </div>
+            <div class="newsletter-form">
+                <h3>Subscribe to Our Newsletter</h3>
+                <form id="newsletterForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select your favorite genre</option>
+                            <option value="fiction">Fiction</option>
+                            <option value="non-fiction">Non-Fiction</option>
+                            <option value="science">Science</option>
+                            <option value="technology">Technology</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="subscribe-button">
+                        <span>Join the Community</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-download" data-aos="fade-up">
+        <div class="app-content">
+            <div class="app-text">
+                <h2>Take Your Library Anywhere</h2>
+                <p>Download our mobile app to access your e-books on the go. Available for iOS and Android devices.</p>
+                <div class="app-buttons">
+                    <a href="#" class="app-button">
+                        <i class="fab fa-apple"></i>
+                        <span>
+                            Download on the<br>
+                            <strong>App Store</strong>
+                        </span>
+                    </a>
+                    <a href="#" class="app-button">
+                        <i class="fab fa-google-play"></i>
+                        <span>
+                            Get it on<br>
+                            <strong>Google Play</strong>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <div class="app-image">
+                <img src="images/app-icon.svg" alt="Mobile App">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About E-Book Library</h3>
+                <p>Your premier destination for digital reading, offering a vast collection of e-books across multiple genres.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="pages/categories.html">Categories</a></li>
+                    <li><a href="pages/featured.html">Featured Books</a></li>
+                    <li><a href="pages/about.html">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-envelope"></i> support@ebooklibrary.com</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Library Street, Book City</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 E-Book Library. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
